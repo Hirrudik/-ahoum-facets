@@ -1,0 +1,301 @@
+conversation_id,user_message,assistant_message,risk_taking,naivety,acidity,adventure_seeking_behavior,assertiveness_and_control_in_relationships,cunningness,democratic_leadership,common_sense,determinedness,honesty_humility,merriness,emotionalism,moroseness,compassion_fatigue,statistical_reasoning,self_improvement,hesitation,discontentment,overprotectiveness,aloofness,genuine,specialist,relationship_building_themes,pure_challenge,overall_facet_score,facet_variance
+conv_0000,How should I handle conflict at work?,Try active listening and finding common ground.,4,5,3,5,5,2,3,3,3,5,4,3,5,2,4,2,4,5,1,4,2,5,4,1,3.5,1.6666666666666667
+conv_0001,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,3,3,2,4,4,3,4,4,1,3,5,3,5,1,2,4,1,4,2,2,1,2,5,2.875,1.7760416666666667
+conv_0002,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,4,4,4,4,5,3,1,4,2,4,2,2,4,5,2,2,4,2,2,4,4,1,5,3.1666666666666665,1.5555555555555554
+conv_0003,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,2,5,2,1,4,4,4,5,1,5,5,1,1,1,1,4,3,3,1,3,3,1,3,2.8333333333333335,2.388888888888889
+conv_0004,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,2,2,1,4,1,4,2,1,5,3,4,3,3,1,3,5,3,1,5,2,3,1,2,2.75,1.9375
+conv_0005,How should I handle conflict at work?,Try active listening and finding common ground.,2,4,5,3,1,4,5,4,5,5,3,5,4,5,3,3,4,2,2,5,1,5,4,4,3.6666666666666665,1.6388888888888886
+conv_0006,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,4,4,3,2,4,1,1,1,1,3,1,4,5,1,3,3,1,5,1,3,2,4,3,2.6666666666666665,1.888888888888889
+conv_0007,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,4,1,1,2,4,4,2,3,1,5,1,1,3,1,2,2,4,5,1,1,3,2,5,2.4583333333333335,2.0815972222222228
+conv_0008,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,2,4,3,3,1,5,4,2,3,1,1,4,3,5,3,4,4,3,4,3,2,3,3,3.0833333333333335,1.2430555555555556
+conv_0009,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,4,1,1,2,1,3,4,1,1,2,2,3,4,2,1,4,4,1,2,1,4,5,5,2.5833333333333335,1.9930555555555556
+conv_0010,How should I handle conflict at work?,Try active listening and finding common ground.,3,1,1,3,3,3,4,1,4,3,1,4,4,3,1,3,1,5,2,2,2,3,5,1,2.625,1.6510416666666667
+conv_0011,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,4,1,5,4,3,1,1,4,3,3,5,3,3,3,2,5,1,4,1,5,4,5,3.125,2.109375
+conv_0012,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,4,3,1,1,4,4,5,5,3,4,1,5,5,1,5,3,4,1,4,5,5,1,3,3.3333333333333335,2.305555555555556
+conv_0013,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,1,2,2,3,2,2,3,2,2,2,1,1,1,3,5,2,2,3,2,1,5,4,2,2.2916666666666665,1.2065972222222223
+conv_0014,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,4,5,4,1,4,3,4,2,2,3,1,2,5,2,2,1,4,2,3,4,5,1,5,2.9166666666666665,1.9930555555555556
+conv_0015,How should I handle conflict at work?,Try active listening and finding common ground.,4,4,4,5,4,5,4,3,4,5,2,4,2,3,1,3,4,2,2,5,2,5,1,4,3.4166666666666665,1.576388888888889
+conv_0016,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,1,2,2,1,2,1,5,5,1,5,5,5,3,4,2,3,5,1,5,4,5,1,4,3.2083333333333335,2.748263888888889
+conv_0017,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,4,2,2,5,4,1,5,2,2,5,4,2,4,2,2,3,2,1,5,5,4,2,1,3.0833333333333335,2.076388888888889
+conv_0018,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,3,4,4,2,3,4,1,1,5,3,3,5,4,3,1,1,2,3,4,5,5,4,2,3.1666666666666665,1.722222222222222
+conv_0019,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,3,2,3,1,2,5,2,2,2,2,3,1,4,2,5,2,5,3,5,4,1,5,5,3.0833333333333335,2.076388888888889
+conv_0020,How should I handle conflict at work?,Try active listening and finding common ground.,1,4,2,5,1,3,1,3,4,2,1,5,4,1,5,1,3,1,1,1,4,1,5,3,2.5833333333333335,2.409722222222222
+conv_0021,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,1,4,4,5,1,3,4,1,4,4,3,2,5,5,3,4,1,4,3,5,4,5,1,3.2916666666666665,1.9565972222222223
+conv_0022,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,5,2,2,2,5,3,5,3,3,2,4,1,2,2,4,1,5,5,2,1,2,3,2,2.9583333333333335,1.956597222222222
+conv_0023,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,5,5,5,3,5,1,4,1,1,5,4,4,4,3,5,4,3,2,2,3,3,5,5,3.5,1.9166666666666667
+conv_0024,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,4,2,4,4,5,1,1,3,5,4,1,4,1,1,1,5,2,4,5,5,5,5,5,3.2916666666666665,2.6232638888888893
+conv_0025,How should I handle conflict at work?,Try active listening and finding common ground.,3,4,5,4,3,3,4,1,2,1,1,1,5,3,1,3,4,2,4,4,5,2,4,4,3.0416666666666665,1.7899305555555554
+conv_0026,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,2,4,2,4,4,5,1,4,3,1,1,1,5,4,5,4,5,5,3,5,2,3,5,3.3333333333333335,2.138888888888889
+conv_0027,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,2,2,2,3,5,5,1,1,2,1,3,5,2,1,3,3,1,5,1,2,1,3,1,2.3333333333333335,1.9722222222222223
+conv_0028,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,4,1,5,5,3,5,5,5,5,2,2,3,1,5,1,1,3,5,5,4,1,1,2,3.2916666666666665,2.789930555555556
+conv_0029,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,2,2,2,3,3,2,4,1,4,5,3,1,1,5,5,2,3,3,4,2,2,2,2,2.7916666666666665,1.4982638888888886
+conv_0030,How should I handle conflict at work?,Try active listening and finding common ground.,3,3,2,4,1,1,4,2,3,1,5,5,4,2,1,2,1,4,4,5,2,5,2,5,2.9583333333333335,2.123263888888889
+conv_0031,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,3,3,3,1,3,4,4,1,3,3,3,5,2,5,2,3,3,5,5,2,4,2,5,3.2083333333333335,1.4149305555555556
+conv_0032,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,1,5,1,4,2,2,1,2,5,3,1,2,1,1,3,5,1,2,4,1,1,3,5,2.5416666666666665,2.414930555555556
+conv_0033,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,2,4,2,5,2,3,3,3,3,4,5,2,2,3,3,1,5,4,2,1,1,2,4,2.9166666666666665,1.4930555555555556
+conv_0034,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,1,5,4,1,4,2,3,1,5,2,4,2,1,4,3,2,1,5,4,2,2,3,3,2.7083333333333335,1.873263888888889
+conv_0035,How should I handle conflict at work?,Try active listening and finding common ground.,5,5,1,1,5,5,4,3,1,3,3,5,4,2,4,4,3,4,1,3,1,2,3,2,3.0833333333333335,1.993055555555556
+conv_0036,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,5,4,5,2,4,3,4,1,4,1,4,1,2,5,3,4,5,3,3,1,2,2,5,3.1666666666666665,1.888888888888889
+conv_0037,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,4,2,5,2,4,1,5,1,1,1,3,3,1,5,4,4,2,5,3,1,2,4,3,2.8333333333333335,2.055555555555556
+conv_0038,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,1,4,5,3,1,5,4,3,5,5,5,3,3,2,4,1,5,2,1,2,3,5,1,3.1666666666666665,2.222222222222222
+conv_0039,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,1,1,1,2,5,3,3,3,3,2,4,5,1,4,3,4,5,1,1,5,5,3,1,2.7916666666666665,2.331597222222222
+conv_0040,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,2,5,3,2,1,5,4,5,4,5,5,5,4,4,5,2,3,3,3,4,4,2,3.5833333333333335,1.4930555555555554
+conv_0041,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,3,5,4,3,2,2,3,4,2,5,2,1,1,4,3,4,4,4,4,5,5,2,1,3.1666666666666665,1.6388888888888886
+conv_0042,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,2,1,3,5,1,3,1,5,5,2,4,1,1,3,5,1,5,1,2,4,1,5,2,2.7916666666666665,2.581597222222222
+conv_0043,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,3,4,1,2,3,2,2,3,2,3,1,3,3,4,3,3,1,4,5,1,1,5,3,2.625,1.484375
+conv_0044,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,4,2,5,1,1,4,1,1,4,4,5,1,1,5,3,3,3,5,1,5,5,3,2,2.9583333333333335,2.456597222222222
+conv_0045,How should I handle conflict at work?,Try active listening and finding common ground.,1,3,2,2,4,1,2,3,4,1,5,3,2,2,3,2,4,1,4,2,5,1,1,3,2.5416666666666665,1.5815972222222223
+conv_0046,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,5,1,5,3,3,1,4,2,3,3,4,4,5,5,2,2,1,5,3,5,3,4,5,3.375,1.8177083333333333
+conv_0047,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,2,2,1,5,4,3,2,2,3,4,4,5,5,1,2,5,4,3,4,2,4,1,2,3.0833333333333335,1.7430555555555556
+conv_0048,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,1,2,3,1,1,2,5,1,1,3,4,2,2,5,5,2,5,3,2,5,2,4,1,2.7083333333333335,2.123263888888889
+conv_0049,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,1,5,1,2,4,5,2,5,3,1,3,2,4,5,1,5,2,5,1,2,5,4,2,3.0,2.4166666666666665
+conv_0050,How should I handle conflict at work?,Try active listening and finding common ground.,2,4,3,1,3,5,4,3,2,5,5,3,3,4,1,3,3,2,5,1,2,4,4,3,3.125,1.5260416666666667
+conv_0051,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,4,3,1,3,5,3,2,1,2,2,5,1,1,1,1,1,5,3,2,1,3,3,2,2.4166666666666665,1.7430555555555554
+conv_0052,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,4,4,3,2,4,3,5,4,3,3,1,5,1,2,1,1,4,3,5,1,5,1,2,3.0,2.1666666666666665
+conv_0053,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,4,3,2,1,5,2,2,1,2,5,2,5,1,3,2,3,5,2,4,3,2,3,2,2.7083333333333335,1.7065972222222225
+conv_0054,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,3,4,4,5,2,3,5,3,2,4,1,4,5,1,5,2,1,5,2,4,2,3,2,3.0416666666666665,1.956597222222222
+conv_0055,How should I handle conflict at work?,Try active listening and finding common ground.,2,3,5,5,2,3,3,4,5,1,5,5,4,1,4,1,2,1,4,5,1,1,3,5,3.125,2.4427083333333335
+conv_0056,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,4,2,5,1,1,5,1,1,1,4,4,3,2,5,5,5,3,4,3,5,2,1,4,3.0416666666666665,2.373263888888889
+conv_0057,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,3,4,5,5,3,5,2,3,2,1,2,1,1,2,3,5,5,1,1,3,4,2,1,2.8333333333333335,2.138888888888889
+conv_0058,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,2,3,2,2,1,3,3,5,5,1,1,4,5,2,3,1,3,3,4,5,1,3,2.9166666666666665,1.9097222222222223
+conv_0059,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,2,4,2,1,1,5,3,3,2,4,3,5,2,2,5,4,5,4,5,5,1,2,5,3.1666666666666665,2.2222222222222223
+conv_0060,How should I handle conflict at work?,Try active listening and finding common ground.,5,3,2,3,2,3,5,5,1,3,4,1,3,3,1,5,3,5,1,5,2,4,3,4,3.1666666666666665,1.8888888888888886
+conv_0061,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,3,5,2,1,3,2,2,3,5,2,4,2,5,5,4,2,5,3,1,1,1,2,4,3.0,2.0833333333333335
+conv_0062,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,3,3,2,1,2,4,4,5,5,4,4,4,2,4,3,1,4,1,2,1,2,3,2,2.9583333333333335,1.706597222222222
+conv_0063,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,5,4,4,3,3,4,5,4,5,3,1,3,3,2,2,2,2,5,4,1,3,5,1,3.1666666666666665,1.722222222222222
+conv_0064,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,5,3,4,2,4,3,3,3,1,4,4,5,5,5,3,4,3,1,5,3,3,1,2,3.375,1.6510416666666667
+conv_0065,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,5,3,1,1,4,2,4,3,4,1,1,5,5,3,2,4,3,5,4,5,4,2,3.2083333333333335,1.9149305555555554
+conv_0066,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,4,1,1,4,4,4,1,1,4,5,5,2,3,5,1,5,2,2,3,5,1,1,4,2.9583333333333335,2.373263888888889
+conv_0067,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,3,3,1,1,4,1,4,4,1,2,2,4,1,2,1,1,1,5,1,5,4,2,2,2.3333333333333335,1.9722222222222223
+conv_0068,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,2,2,2,2,4,1,3,5,3,3,1,1,1,2,4,2,4,4,3,3,4,4,2,2.6666666666666665,1.3055555555555556
+conv_0069,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,3,1,4,2,3,2,4,4,5,1,5,3,2,3,4,5,5,5,3,4,2,2,3,3.2083333333333335,1.5815972222222223
+conv_0070,How should I handle conflict at work?,Try active listening and finding common ground.,5,1,3,3,4,2,3,3,5,5,1,4,1,5,2,5,4,5,4,4,4,4,4,2,3.4583333333333335,1.748263888888889
+conv_0071,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,3,1,4,2,5,2,4,2,2,4,2,3,3,2,5,4,3,5,2,5,1,3,2,2.9166666666666665,1.659722222222222
+conv_0072,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,2,4,2,5,5,5,1,4,5,1,4,2,1,3,1,1,4,2,3,5,5,1,4,3.0833333333333335,2.4097222222222223
+conv_0073,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,5,3,2,3,2,5,2,4,1,1,5,4,3,4,1,1,4,4,1,3,5,5,4,3.1666666666666665,2.0555555555555554
+conv_0074,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,1,1,4,4,4,3,5,4,2,2,1,5,4,2,5,1,3,5,5,3,5,1,1,3.1666666666666665,2.4722222222222223
+conv_0075,How should I handle conflict at work?,Try active listening and finding common ground.,3,4,2,4,5,2,3,3,2,1,2,5,1,3,2,4,4,5,4,2,2,4,2,5,3.0833333333333335,1.5763888888888886
+conv_0076,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,5,5,2,1,2,3,2,2,2,1,2,1,4,3,1,4,1,1,3,5,5,1,2,2.4583333333333335,2.0815972222222223
+conv_0077,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,2,2,1,1,1,1,5,1,5,5,1,3,4,2,5,4,3,2,2,5,1,3,5,2.8333333333333335,2.472222222222222
+conv_0078,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,1,1,5,1,4,2,5,3,4,5,1,1,1,1,3,4,2,3,3,2,2,1,3,2.5416666666666665,1.9149305555555556
+conv_0079,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,2,2,4,5,5,2,1,4,5,2,5,4,4,3,2,4,3,3,5,5,3,5,4,3.625,1.5677083333333333
+conv_0080,How should I handle conflict at work?,Try active listening and finding common ground.,1,4,3,3,4,5,5,3,2,5,4,5,4,3,5,4,3,2,4,2,2,1,5,4,3.4583333333333335,1.581597222222222
+conv_0081,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,1,3,4,2,5,1,2,5,2,4,4,4,1,4,5,2,3,5,5,4,1,2,1,3.0,2.1666666666666665
+conv_0082,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,2,1,5,2,1,2,3,5,4,2,3,4,4,2,1,2,3,4,2,1,2,5,1,2.625,1.734375
+conv_0083,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,4,2,1,5,1,5,3,4,3,2,1,5,5,1,1,2,3,5,2,3,2,5,1,2.875,2.2760416666666665
+conv_0084,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,3,4,3,4,2,2,5,4,5,1,4,3,1,1,3,1,4,5,1,4,2,4,5,3.0,2.0833333333333335
+conv_0085,How should I handle conflict at work?,Try active listening and finding common ground.,4,3,5,2,3,4,5,2,3,2,4,2,1,3,2,4,4,2,4,5,5,5,1,2,3.2083333333333335,1.6649305555555554
+conv_0086,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,4,1,4,4,3,5,4,3,5,4,4,1,1,5,4,2,1,5,4,4,2,5,4,3.3333333333333335,2.055555555555556
+conv_0087,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,2,5,2,1,5,2,3,1,1,1,3,3,4,2,4,2,3,3,4,5,4,2,4,2.7916666666666665,1.7482638888888886
+conv_0088,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,2,2,5,3,2,3,4,1,5,3,2,3,2,3,2,4,2,2,1,2,1,5,1,2.5416666666666665,1.5815972222222223
+conv_0089,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,5,4,3,3,1,1,5,5,2,5,2,4,1,4,5,4,4,4,5,4,2,5,3.4583333333333335,2.081597222222222
+conv_0090,How should I handle conflict at work?,Try active listening and finding common ground.,4,5,3,2,4,3,3,5,3,2,2,1,2,3,2,5,1,3,1,3,5,1,4,3,2.9166666666666665,1.6597222222222223
+conv_0091,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,4,4,1,5,4,4,5,4,4,4,2,5,4,5,3,3,4,5,5,5,2,3,3.75,1.4375
+conv_0092,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,5,2,2,5,1,5,5,2,2,5,5,5,2,5,5,4,1,3,1,4,3,5,4,3.5833333333333335,2.326388888888889
+conv_0093,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,2,4,2,4,4,2,3,1,5,4,5,2,5,2,5,1,1,1,1,1,1,2,4,2.7916666666666665,2.4149305555555554
+conv_0094,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,1,2,2,2,4,5,4,3,2,3,1,1,4,5,3,5,4,1,5,5,1,3,1,3.0,2.3333333333333335
+conv_0095,How should I handle conflict at work?,Try active listening and finding common ground.,5,3,3,1,5,4,5,2,4,3,4,3,3,4,3,3,2,5,5,2,4,1,1,1,3.1666666666666665,1.8055555555555554
+conv_0096,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,2,3,1,4,4,1,1,1,2,2,2,5,4,4,3,2,5,5,4,2,3,2,1,2.7083333333333335,1.7899305555555554
+conv_0097,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,1,1,3,4,2,1,2,4,4,5,4,3,1,5,3,2,1,4,1,2,5,5,5,2.9166666666666665,2.2430555555555554
+conv_0098,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,3,3,1,4,5,5,2,2,5,5,4,3,2,3,4,5,3,5,5,1,3,3,5,3.5416666666666665,1.6649305555555556
+conv_0099,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,5,2,2,1,4,5,3,1,4,3,2,2,3,1,2,5,3,3,2,1,5,1,2.7083333333333335,1.956597222222222
+conv_0100,How should I handle conflict at work?,Try active listening and finding common ground.,4,4,2,2,2,4,1,1,2,5,1,4,3,3,3,5,2,4,5,4,4,2,3,2,3.0,1.5833333333333333
+conv_0101,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,5,5,2,4,4,1,5,4,1,4,5,3,5,2,4,4,2,2,3,4,4,3,1,3.4166666666666665,1.826388888888889
+conv_0102,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,5,4,2,5,4,3,5,4,1,1,2,4,1,3,4,3,3,1,4,5,1,1,4,3.0416666666666665,2.0399305555555554
+conv_0103,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,3,4,3,1,2,5,1,4,5,2,2,3,5,3,1,5,1,3,5,3,5,3,2,3.125,1.9427083333333333
+conv_0104,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,2,3,5,5,5,4,1,5,2,5,4,2,4,2,3,1,1,4,1,4,4,4,1,3.125,2.109375
+conv_0105,How should I handle conflict at work?,Try active listening and finding common ground.,4,1,4,5,4,2,4,3,4,2,2,1,5,4,1,5,4,3,4,2,2,3,1,5,3.125,1.859375
+conv_0106,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,2,1,3,2,3,4,5,2,2,4,1,5,2,5,2,5,3,2,5,1,3,3,1,2.9166666666666665,1.9097222222222223
+conv_0107,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,4,1,5,1,1,2,5,4,2,1,1,1,5,5,2,4,2,3,1,1,1,2,2,2.5416666666666665,2.498263888888889
+conv_0108,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,2,5,5,2,1,2,2,2,3,5,4,4,3,2,3,3,1,5,4,2,4,4,5,3.0833333333333335,1.8263888888888886
+conv_0109,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,4,3,5,1,2,4,2,1,2,1,3,4,1,2,4,3,4,1,3,2,3,3,5,2.7916666666666665,1.5815972222222223
+conv_0110,How should I handle conflict at work?,Try active listening and finding common ground.,3,3,4,2,4,4,1,4,5,5,1,2,2,4,4,4,2,3,5,3,3,2,3,1,3.0833333333333335,1.493055555555556
+conv_0111,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,5,4,3,5,4,3,1,4,3,1,5,5,5,5,2,4,4,2,3,3,5,1,3.4166666666666665,1.9930555555555554
+conv_0112,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,1,4,1,4,2,2,5,3,5,4,5,1,4,2,3,4,4,1,3,2,4,4,1,3.0,1.8333333333333333
+conv_0113,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,2,3,4,4,2,5,4,2,1,5,3,4,2,1,3,2,2,3,1,1,5,4,3,2.9583333333333335,1.7899305555555554
+conv_0114,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,3,1,4,5,2,2,3,4,1,4,4,1,3,4,2,1,5,3,1,5,5,4,4,3.0833333333333335,1.9097222222222223
+conv_0115,How should I handle conflict at work?,Try active listening and finding common ground.,4,1,1,3,4,5,2,3,1,3,3,3,3,2,4,5,3,3,3,4,1,1,2,1,2.7083333333333335,1.5399305555555556
+conv_0116,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,3,3,2,3,1,4,4,5,1,3,4,1,4,3,4,5,5,4,1,1,1,4,1,2.9166666666666665,1.9930555555555556
+conv_0117,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,5,3,1,3,1,4,3,4,4,2,1,5,1,5,1,4,3,3,2,5,5,5,4,3.2083333333333335,2.081597222222222
+conv_0118,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,4,1,5,5,1,5,1,4,3,1,2,1,5,4,4,1,3,2,4,5,5,3,3.2083333333333335,2.4149305555555554
+conv_0119,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,5,3,4,4,4,4,4,5,3,4,2,2,3,1,1,1,2,1,5,4,2,3,3.0,1.8333333333333333
+conv_0120,How should I handle conflict at work?,Try active listening and finding common ground.,3,4,2,1,1,5,5,1,3,3,5,4,1,5,5,1,1,3,4,4,1,2,5,5,3.0833333333333335,2.5763888888888893
+conv_0121,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,2,3,1,1,5,1,1,1,5,3,3,1,5,3,3,3,5,5,1,4,3,4,5,2.875,2.4427083333333335
+conv_0122,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,5,4,5,1,5,2,4,2,5,1,3,5,1,4,2,2,2,4,1,4,2,5,3,3.2083333333333335,2.248263888888889
+conv_0123,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,4,1,1,4,2,3,1,2,5,1,2,2,3,3,5,2,2,3,1,1,4,3,4,2.625,1.6510416666666667
+conv_0124,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,5,2,5,3,2,1,1,4,3,3,1,5,2,5,5,1,1,1,4,5,3,2,4,2.9583333333333335,2.2899305555555554
+conv_0125,How should I handle conflict at work?,Try active listening and finding common ground.,3,5,1,5,2,4,4,2,3,3,4,4,1,3,2,3,1,4,4,1,2,4,5,4,3.0833333333333335,1.6597222222222223
+conv_0126,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,1,1,4,3,5,2,4,2,4,3,3,3,3,1,1,5,2,4,4,1,4,1,5,2.9583333333333335,2.039930555555556
+conv_0127,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,5,3,3,3,5,4,2,3,3,3,2,3,2,3,5,5,2,5,2,5,5,2,4,3.375,1.4010416666666667
+conv_0128,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,4,2,4,1,1,5,5,3,4,1,5,4,5,5,1,1,5,2,5,5,3,3,3.4166666666666665,2.4097222222222223
+conv_0129,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,2,2,5,3,2,1,5,4,5,4,3,4,3,1,4,5,3,5,2,3,4,3,5,3.375,1.5677083333333333
+conv_0130,How should I handle conflict at work?,Try active listening and finding common ground.,1,3,4,2,1,2,3,5,5,4,5,1,5,4,3,3,5,2,3,5,4,5,3,4,3.4166666666666665,1.826388888888889
+conv_0131,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,1,4,1,2,4,1,3,3,2,4,4,4,2,4,3,1,3,3,1,3,2,1,3,2.6666666666666665,1.472222222222222
+conv_0132,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,3,2,4,3,4,5,3,1,4,5,1,1,1,1,3,3,3,5,5,5,2,5,3,3.2083333333333335,2.164930555555556
+conv_0133,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,2,2,5,4,2,1,3,1,3,3,2,2,1,3,1,4,1,5,1,5,5,5,4,2.8333333333333335,2.138888888888889
+conv_0134,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,1,4,3,2,1,2,4,3,3,3,4,5,5,2,5,5,3,3,2,1,2,2,4,2.9166666666666665,1.743055555555556
+conv_0135,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,2,2,5,4,2,3,3,5,5,1,1,1,5,5,5,3,5,3,1,1,1,2,2.9583333333333335,2.456597222222222
+conv_0136,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,4,4,4,2,2,4,4,5,4,5,3,2,4,2,2,2,3,1,4,1,1,1,2,2.8333333333333335,1.6388888888888886
+conv_0137,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,2,2,1,2,1,5,4,1,5,4,3,1,1,3,3,1,3,2,4,4,4,2,3,2.75,1.8541666666666667
+conv_0138,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,1,4,3,5,1,2,2,5,1,4,3,1,2,5,5,3,5,5,1,4,3,1,3.0833333333333335,2.4097222222222228
+conv_0139,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,1,5,4,3,3,4,5,2,1,5,4,1,3,2,3,4,1,4,1,5,2,5,3.0416666666666665,2.206597222222222
+conv_0140,How should I handle conflict at work?,Try active listening and finding common ground.,5,4,2,1,1,3,1,4,5,5,5,2,1,4,2,3,4,4,4,5,4,1,4,5,3.2916666666666665,2.2065972222222223
+conv_0141,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,3,3,5,1,1,2,5,4,5,2,5,5,2,1,4,2,3,1,3,1,4,4,5,3.125,2.1927083333333335
+conv_0142,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,1,4,2,4,2,1,4,4,1,4,2,4,3,5,2,3,1,2,5,5,1,1,2,2.75,1.9375
+conv_0143,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,1,4,3,5,4,5,4,3,1,3,1,1,5,3,4,3,5,1,5,2,2,4,5,3.25,2.1041666666666665
+conv_0144,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,4,2,4,2,1,5,4,2,3,4,1,1,3,2,4,2,1,2,1,2,3,5,3,2.7083333333333335,1.623263888888889
+conv_0145,How should I handle conflict at work?,Try active listening and finding common ground.,3,5,5,4,4,3,3,1,1,4,4,1,1,2,2,1,2,5,4,4,1,3,1,2,2.75,2.0208333333333335
+conv_0146,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,2,5,2,5,5,2,2,5,3,5,4,5,3,4,1,1,3,5,2,3,4,4,1,3.2916666666666665,1.9565972222222223
+conv_0147,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,3,4,3,2,1,4,3,5,1,2,3,2,2,4,4,3,5,3,5,2,1,3,3,3.0,1.4166666666666667
+conv_0148,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,2,2,5,2,4,1,3,1,3,4,2,5,4,1,5,2,4,5,4,4,2,3,5,3.25,1.9375
+conv_0149,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,4,2,3,5,3,1,5,3,4,5,5,2,4,1,3,2,3,1,1,5,1,3,4,3.0,2.0
+conv_0150,How should I handle conflict at work?,Try active listening and finding common ground.,4,5,3,3,1,3,2,1,2,5,4,5,4,5,3,2,4,1,2,1,2,2,5,4,3.0416666666666665,1.956597222222222
+conv_0151,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,2,3,3,1,1,5,2,1,1,2,5,1,5,4,5,3,3,5,3,4,2,3,3,2.9583333333333335,1.956597222222222
+conv_0152,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,4,2,5,5,4,2,4,2,4,5,5,1,3,4,1,3,4,2,3,5,1,3,3,3.3333333333333335,1.8055555555555556
+conv_0153,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,4,2,5,2,4,3,2,1,1,5,4,5,5,5,1,1,5,1,4,5,1,2,5,3.25,2.7708333333333335
+conv_0154,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,4,3,3,4,4,4,3,4,1,5,5,2,2,5,1,3,3,1,3,4,5,5,1,3.3333333333333335,1.8888888888888886
+conv_0155,How should I handle conflict at work?,Try active listening and finding common ground.,3,2,2,3,2,1,1,3,2,1,1,4,4,1,3,5,5,1,1,1,3,4,1,1,2.2916666666666665,1.7899305555555554
+conv_0156,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,3,1,2,5,1,1,2,3,1,5,1,5,4,4,5,3,1,1,4,5,1,1,3,2.6666666666666665,2.472222222222222
+conv_0157,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,4,4,2,1,3,3,4,3,2,1,2,5,4,3,5,3,1,1,1,3,5,1,5,2.8333333333333335,1.972222222222222
+conv_0158,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,5,3,3,4,3,3,2,1,4,4,4,2,3,1,5,3,2,3,3,2,4,4,1,3.0,1.25
+conv_0159,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,4,5,3,5,3,4,1,1,5,1,4,5,3,1,2,1,3,5,3,2,4,1,5,3.0,2.4166666666666665
+conv_0160,How should I handle conflict at work?,Try active listening and finding common ground.,4,3,5,4,5,2,2,1,1,2,5,2,1,2,2,5,4,1,5,2,2,4,1,1,2.75,2.2708333333333335
+conv_0161,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,1,4,3,3,2,2,1,3,2,4,2,2,3,3,5,4,3,1,4,4,3,4,3,2.875,1.109375
+conv_0162,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,5,2,3,3,2,1,1,1,3,4,3,4,2,5,4,1,3,2,1,2,5,3,3,2.7083333333333335,1.623263888888889
+conv_0163,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,4,2,1,5,4,1,1,5,4,1,1,4,3,1,2,4,1,5,2,1,2,2,2.6666666666666665,2.305555555555556
+conv_0164,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,2,3,4,3,5,1,4,4,5,3,1,3,2,3,4,1,3,1,1,2,2,4,5,2.875,1.6927083333333333
+conv_0165,How should I handle conflict at work?,Try active listening and finding common ground.,1,5,4,1,1,5,3,2,3,5,2,3,2,1,3,2,2,2,3,4,3,5,3,2,2.7916666666666665,1.6649305555555554
+conv_0166,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,3,3,2,1,1,5,3,1,1,4,4,1,5,1,2,3,5,2,5,2,3,3,4,2.7083333333333335,2.039930555555556
+conv_0167,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,4,2,4,3,5,4,2,2,3,2,1,5,4,5,3,4,4,1,3,2,1,1,5,3.0,1.8333333333333333
+conv_0168,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,5,1,2,4,5,2,3,5,4,3,3,4,5,1,4,4,4,3,2,1,5,5,2,3.4166666666666665,1.9097222222222223
+conv_0169,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,5,5,4,2,1,2,2,1,1,5,5,1,3,5,3,1,5,2,1,4,3,1,2.7916666666666665,2.581597222222222
+conv_0170,How should I handle conflict at work?,Try active listening and finding common ground.,1,5,5,5,4,5,1,5,2,5,4,2,1,1,3,2,3,2,2,4,3,4,2,1,3.0,2.25
+conv_0171,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,4,3,3,4,3,5,1,1,1,3,3,2,2,1,5,2,2,3,5,1,2,5,5,2.8333333333333335,1.9722222222222223
+conv_0172,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,5,5,5,2,1,5,5,2,1,3,2,1,5,1,1,1,3,1,3,5,3,5,5,2.9583333333333335,2.956597222222222
+conv_0173,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,2,4,1,4,1,1,5,1,1,3,4,3,1,5,3,3,2,1,5,3,3,5,1,2.7083333333333335,2.123263888888889
+conv_0174,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,3,2,4,1,4,4,4,1,1,5,2,2,5,5,4,5,3,2,5,3,3,3,3,3.1666666666666665,1.722222222222222
+conv_0175,How should I handle conflict at work?,Try active listening and finding common ground.,4,3,4,4,3,2,3,3,3,2,1,1,4,4,2,5,1,4,1,2,2,5,5,2,2.9166666666666665,1.659722222222222
+conv_0176,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,3,5,3,4,5,3,4,1,4,5,2,1,3,5,2,4,2,5,5,2,4,2,3.2916666666666665,1.873263888888889
+conv_0177,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,5,3,3,1,5,3,2,4,2,4,3,1,2,2,2,4,3,2,2,1,1,3,3,2.75,1.5208333333333333
+conv_0178,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,1,5,4,5,2,5,3,4,2,5,4,4,2,5,4,4,1,4,1,5,5,5,3,3.6666666666666665,1.9722222222222223
+conv_0179,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,4,2,1,3,5,5,2,2,3,1,5,3,4,4,3,5,3,5,2,3,5,3,3,3.375,1.6510416666666667
+conv_0180,How should I handle conflict at work?,Try active listening and finding common ground.,5,5,1,3,4,3,3,5,3,3,4,5,3,2,1,4,3,2,3,3,5,5,5,2,3.4166666666666665,1.576388888888889
+conv_0181,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,1,4,5,5,3,3,2,2,5,3,1,4,3,3,2,4,5,3,5,3,5,4,2,3.3333333333333335,1.5555555555555554
+conv_0182,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,1,2,4,1,3,3,5,2,3,2,3,5,4,5,1,3,1,1,2,3,1,4,1,2.6666666666666665,1.888888888888889
+conv_0183,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,2,1,5,2,4,2,1,3,3,4,4,3,4,2,5,5,2,5,1,2,4,2,3,3.0416666666666665,1.7065972222222223
+conv_0184,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,3,4,5,2,1,4,4,3,5,3,3,5,1,3,3,4,5,2,1,1,5,4,4,3.2916666666666665,1.7899305555555554
+conv_0185,How should I handle conflict at work?,Try active listening and finding common ground.,5,4,1,1,2,5,3,3,2,2,4,2,2,3,4,2,2,4,5,4,3,5,1,4,3.0416666666666665,1.7065972222222223
+conv_0186,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,5,4,2,4,1,4,5,5,4,5,2,4,2,2,3,4,5,2,3,4,4,1,1,3.2916666666666665,1.7899305555555554
+conv_0187,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,1,2,5,2,1,5,1,2,3,4,1,2,5,1,1,4,2,3,5,2,5,1,4,2.6666666666666665,2.3055555555555554
+conv_0188,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,3,4,1,3,2,4,3,1,5,5,1,1,5,3,5,1,4,2,4,4,1,5,3,3.0833333333333335,2.159722222222222
+conv_0189,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,5,3,4,3,5,2,5,1,3,2,3,3,4,1,3,5,5,4,1,1,5,2,4,3.25,1.9375
+conv_0190,How should I handle conflict at work?,Try active listening and finding common ground.,4,5,5,2,2,1,4,4,5,1,4,1,1,5,1,2,2,3,5,3,2,3,5,5,3.125,2.359375
+conv_0191,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,4,1,5,2,2,1,5,2,5,2,5,3,5,5,1,3,4,1,4,2,4,5,4,3.1666666666666665,2.388888888888889
+conv_0192,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,1,4,1,1,4,3,3,2,1,4,1,5,1,1,3,4,1,3,2,3,3,3,1,2.3333333333333335,1.6388888888888886
+conv_0193,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,2,5,5,5,2,5,5,3,1,1,3,3,3,1,5,3,2,3,4,3,1,3,4,3.0416666666666665,2.0399305555555554
+conv_0194,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,5,3,4,4,2,1,3,4,2,5,4,2,1,1,4,4,3,2,4,3,3,4,1,2.9583333333333335,1.5399305555555554
+conv_0195,How should I handle conflict at work?,Try active listening and finding common ground.,2,2,1,4,2,4,4,3,1,4,5,1,2,3,2,2,1,2,4,2,3,3,5,3,2.7083333333333335,1.456597222222222
+conv_0196,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,3,1,3,4,1,5,4,2,2,2,4,4,4,1,1,2,3,2,5,1,4,1,4,2.7083333333333335,1.7899305555555554
+conv_0197,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,5,1,4,5,2,2,4,1,5,1,2,5,1,3,4,4,3,2,5,4,3,3,2,3.1666666666666665,2.0555555555555554
+conv_0198,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,1,4,1,3,5,5,2,5,5,5,3,5,5,5,1,3,2,1,4,3,3,4,4,3.375,2.1510416666666665
+conv_0199,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,2,5,3,5,5,4,2,1,2,5,2,4,1,4,1,5,1,1,1,2,2,5,1,2.8333333333333335,2.555555555555556
+conv_0200,How should I handle conflict at work?,Try active listening and finding common ground.,3,5,1,1,2,5,1,1,5,3,5,5,3,5,1,5,3,4,5,2,1,1,2,2,2.9583333333333335,2.706597222222222
+conv_0201,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,2,4,3,2,2,4,1,1,5,4,3,3,4,3,1,3,3,4,4,3,2,4,5,3.125,1.4427083333333333
+conv_0202,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,1,3,2,1,3,4,5,2,5,4,3,4,4,5,2,4,5,2,3,3,1,5,2,3.25,1.8541666666666667
+conv_0203,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,3,2,5,1,3,2,2,2,5,5,5,4,2,3,5,5,2,5,4,4,5,2,2,3.4166666666666665,1.826388888888889
+conv_0204,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,1,5,2,4,3,3,2,3,3,1,4,4,1,1,3,5,3,1,4,3,5,3,2,2.8333333333333335,1.6388888888888886
+conv_0205,How should I handle conflict at work?,Try active listening and finding common ground.,3,1,4,4,1,2,1,3,1,1,2,3,5,5,4,1,4,2,5,1,2,2,1,2,2.5,2.0
+conv_0206,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,1,3,4,2,2,3,3,3,5,5,5,1,2,4,1,2,2,3,3,1,3,2,3,2.6666666666666665,1.5555555555555556
+conv_0207,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,3,2,1,4,3,2,4,4,5,4,2,2,3,3,3,4,4,5,3,1,5,1,4,3.2083333333333335,1.581597222222222
+conv_0208,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,5,2,4,4,5,4,5,2,5,4,4,5,5,5,3,4,4,3,5,2,5,5,3,4.083333333333333,1.076388888888889
+conv_0209,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,5,4,1,4,2,2,5,4,5,3,2,5,3,5,4,4,4,4,1,3,3,4,1,3.4166666666666665,1.659722222222222
+conv_0210,How should I handle conflict at work?,Try active listening and finding common ground.,4,1,4,2,2,5,4,3,5,2,4,5,4,2,5,2,1,2,4,3,2,3,1,5,3.125,1.859375
+conv_0211,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,3,5,2,3,4,2,2,2,4,1,5,3,1,3,5,4,2,2,4,1,1,3,4,2.9583333333333335,1.7899305555555554
+conv_0212,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,4,5,2,2,2,4,4,3,2,3,2,3,3,5,3,4,3,2,3,1,2,1,2,2.75,1.2708333333333333
+conv_0213,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,4,4,1,5,2,4,2,1,5,1,2,5,5,1,4,2,3,3,1,2,2,1,2,2.75,2.1041666666666665
+conv_0214,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,4,2,1,2,1,2,4,4,2,1,3,4,4,3,2,1,2,5,4,5,4,4,2.875,1.7760416666666667
+conv_0215,How should I handle conflict at work?,Try active listening and finding common ground.,5,5,2,5,2,2,2,4,4,5,4,5,4,1,1,5,4,4,2,3,5,3,3,5,3.5416666666666665,1.831597222222222
+conv_0216,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,5,3,4,1,5,5,4,1,1,4,2,5,5,3,4,3,3,1,5,3,1,4,3,3.2916666666666665,2.0399305555555554
+conv_0217,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,3,4,3,5,1,5,1,2,5,5,4,3,1,1,4,4,3,3,5,2,3,4,3,3.2916666666666665,1.873263888888889
+conv_0218,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,2,5,1,1,2,5,4,5,3,1,3,4,3,5,3,4,4,4,5,4,1,4,3,3.2083333333333335,1.9982638888888886
+conv_0219,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,3,5,3,5,5,4,1,4,4,5,5,3,3,4,2,2,3,2,3,5,4,1,4,3.4583333333333335,1.4982638888888886
+conv_0220,How should I handle conflict at work?,Try active listening and finding common ground.,3,3,4,3,2,2,3,3,2,3,3,4,1,2,4,1,3,3,4,3,5,4,1,4,2.9166666666666665,1.0763888888888888
+conv_0221,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,4,3,3,5,5,5,1,5,1,5,1,4,4,3,1,2,3,4,1,5,2,4,3,3.1666666666666665,2.138888888888889
+conv_0222,How do I improve my mental health?,Practice mindfulness and seek professional support.,1,2,1,5,3,1,4,3,4,1,3,4,5,5,1,3,2,3,5,4,2,1,2,1,2.75,2.1041666666666665
+conv_0223,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,1,1,2,2,1,5,2,3,4,1,1,4,5,4,2,4,1,4,3,2,4,1,2,2.5416666666666665,1.8315972222222223
+conv_0224,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",1,5,3,5,3,4,2,4,3,3,3,1,2,4,4,5,3,3,3,4,5,1,2,1,3.0833333333333335,1.6597222222222223
+conv_0225,How should I handle conflict at work?,Try active listening and finding common ground.,4,3,2,4,4,4,2,2,5,5,1,2,2,2,5,4,3,5,2,5,1,2,1,2,3.0,1.9166666666666667
+conv_0226,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,4,3,1,5,4,5,1,3,5,2,4,5,4,2,3,3,2,4,5,2,1,4,3,3.3333333333333335,1.8055555555555556
+conv_0227,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,3,4,3,2,4,1,2,5,2,4,2,1,1,5,3,4,4,3,1,1,2,5,5,2.875,1.9427083333333333
+conv_0228,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,2,5,3,2,3,2,5,3,3,3,2,4,5,3,4,5,5,3,3,2,4,4,3,3.4583333333333335,1.1649305555555556
+conv_0229,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,3,5,5,3,1,4,5,5,1,2,1,1,5,4,1,2,3,1,1,2,4,1,1,2.75,2.6875
+conv_0230,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,1,4,1,3,5,3,1,2,5,3,4,2,3,4,1,4,3,3,1,4,4,1,2.8333333333333335,1.7222222222222223
+conv_0231,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,2,3,2,5,5,5,1,4,2,2,2,2,5,2,4,5,2,1,3,3,3,5,3.0416666666666665,1.956597222222222
+conv_0232,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,5,4,1,1,3,3,3,2,4,4,4,4,3,1,3,4,3,4,5,1,5,2,3,3.0833333333333335,1.576388888888889
+conv_0233,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,3,5,4,4,3,4,5,4,5,2,5,1,1,1,3,3,3,5,3,2,1,5,1,3.125,2.109375
+conv_0234,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,5,4,2,3,3,2,2,4,3,3,1,5,5,1,5,2,5,5,1,4,5,5,4,3.4166666666666665,1.9930555555555556
+conv_0235,How should I handle conflict at work?,Try active listening and finding common ground.,1,4,1,2,1,2,2,1,3,1,5,5,3,2,3,5,3,1,3,2,1,4,5,5,2.7083333333333335,2.206597222222222
+conv_0236,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,1,4,1,5,1,4,3,2,1,2,5,3,3,1,3,1,1,2,3,1,2,4,2,2.4166666666666665,1.659722222222222
+conv_0237,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,1,5,5,5,2,1,3,2,2,1,4,2,4,4,5,1,4,1,5,1,2,4,1,2.7916666666666665,2.4149305555555554
+conv_0238,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,1,4,5,5,4,2,2,5,5,4,2,5,2,5,1,3,1,5,3,3,5,5,2,3.4166666666666665,2.159722222222222
+conv_0239,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",5,4,5,4,5,2,4,1,4,2,4,5,5,2,3,5,1,2,4,4,1,5,2,1,3.3333333333333335,2.2222222222222223
+conv_0240,How should I handle conflict at work?,Try active listening and finding common ground.,5,2,4,2,3,2,3,2,3,4,5,3,3,4,3,1,4,1,4,3,1,3,4,3,3.0,1.25
+conv_0241,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,1,3,2,4,4,3,2,1,5,5,3,2,2,4,1,2,5,1,1,3,2,3,2,2.5833333333333335,1.7430555555555554
+conv_0242,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,3,3,5,3,2,5,3,3,4,3,1,5,1,5,4,3,3,3,5,3,1,3,4,3.2916666666666665,1.4565972222222223
+conv_0243,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,3,3,2,5,1,2,4,5,1,3,1,3,5,3,4,3,4,5,5,1,4,4,2,3.0833333333333335,1.9930555555555556
+conv_0244,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,2,3,2,4,3,5,1,2,5,4,1,5,1,2,4,1,5,2,2,5,5,1,3,2.9166666666666665,2.243055555555556
+conv_0245,How should I handle conflict at work?,Try active listening and finding common ground.,2,1,5,1,5,4,5,5,5,3,5,2,2,1,3,1,2,2,4,5,2,1,1,5,3.0,2.6666666666666665
+conv_0246,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,4,3,1,5,1,5,2,1,2,1,3,4,2,5,3,1,2,1,1,1,4,4,5,2.75,2.4375
+conv_0247,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,3,3,3,1,4,2,1,4,4,2,2,2,1,5,2,5,1,5,3,5,2,1,2,2.7083333333333335,1.8732638888888886
+conv_0248,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,2,2,2,4,3,2,2,2,1,4,1,4,2,3,5,5,2,1,3,4,2,3,3,2.7083333333333335,1.2899305555555554
+conv_0249,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,3,1,1,1,3,1,4,3,5,3,4,5,3,1,2,2,1,2,2,1,1,3,3,2.4583333333333335,1.6649305555555556
+conv_0250,How should I handle conflict at work?,Try active listening and finding common ground.,1,4,2,3,2,5,1,4,5,5,5,1,3,1,3,5,5,4,3,5,2,4,1,4,3.25,2.2708333333333335
+conv_0251,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,3,1,1,3,4,5,4,2,5,4,3,2,2,2,5,1,5,4,1,4,1,5,2,2.9583333333333335,2.123263888888889
+conv_0252,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,2,5,1,2,5,4,3,2,1,4,5,3,1,5,5,2,2,1,5,2,3,3,5,3.0833333333333335,2.1597222222222223
+conv_0253,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,1,1,1,3,2,2,3,1,1,5,4,2,2,2,4,5,4,1,1,2,3,2,3,2.375,1.5677083333333333
+conv_0254,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,1,3,4,1,3,2,2,2,4,2,5,1,4,2,1,3,2,1,5,3,5,1,5,2.75,2.0208333333333335
+conv_0255,How should I handle conflict at work?,Try active listening and finding common ground.,1,1,5,1,2,1,4,1,4,1,1,5,2,2,3,5,5,2,5,2,5,1,2,2,2.625,2.5677083333333335
+conv_0256,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,5,5,2,1,1,1,5,4,2,3,4,3,4,1,5,3,4,5,3,2,4,2,1,3.0833333333333335,2.076388888888889
+conv_0257,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,2,4,1,2,5,3,2,1,2,3,1,4,1,4,1,3,3,1,2,3,4,4,5,2.625,1.6510416666666667
+conv_0258,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,4,5,1,1,1,2,2,5,4,4,1,3,2,2,1,2,1,5,4,3,4,4,5,2,2.8333333333333335,2.138888888888889
+conv_0259,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,2,4,1,4,2,4,1,5,2,4,2,5,4,4,2,2,1,5,1,4,2,4,4,3.0,1.8333333333333333
+conv_0260,How should I handle conflict at work?,Try active listening and finding common ground.,3,3,4,2,4,3,2,4,5,5,4,2,4,4,3,5,3,3,4,3,5,3,5,3,3.5833333333333335,0.9097222222222223
+conv_0261,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,5,3,3,2,5,5,5,1,3,5,1,2,5,5,1,3,2,5,3,2,4,4,2,1,3.2083333333333335,2.248263888888889
+conv_0262,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,2,1,1,3,3,1,4,4,2,5,2,2,5,1,4,2,5,3,2,4,1,2,2,2.625,1.734375
+conv_0263,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,3,1,4,1,2,2,3,4,5,4,2,5,4,4,5,2,4,5,2,5,5,4,3.5,1.75
+conv_0264,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,4,1,1,2,5,4,4,2,2,1,3,2,3,2,5,5,1,1,3,2,4,1,4,2.6666666666666665,1.888888888888889
+conv_0265,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,3,2,1,4,2,2,2,1,3,2,1,4,5,1,5,2,2,1,5,2,4,3,2.625,1.734375
+conv_0266,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,2,5,2,5,4,5,2,4,1,3,2,2,2,4,1,5,1,4,2,3,2,5,3,3.0,1.8333333333333333
+conv_0267,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,3,1,4,2,5,1,2,1,5,2,5,3,5,3,2,3,2,2,4,2,3,4,4,2.9166666666666665,1.6597222222222223
+conv_0268,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,5,5,4,2,5,2,2,4,4,1,5,5,5,3,2,4,5,1,5,2,2,4,3,3.4166666666666665,1.9930555555555554
+conv_0269,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,5,1,4,3,4,2,5,5,5,5,5,5,1,3,5,3,5,4,5,2,1,4,4,3.75,1.9375
+conv_0270,How should I handle conflict at work?,Try active listening and finding common ground.,2,5,1,4,1,4,5,4,4,3,5,2,2,5,2,5,2,3,2,4,5,1,1,5,3.2083333333333335,2.248263888888889
+conv_0271,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,2,3,1,5,5,3,3,2,4,4,2,4,1,4,2,4,5,3,1,5,5,2,3,3.1666666666666665,1.7222222222222223
+conv_0272,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,1,2,1,4,5,1,5,2,4,2,4,4,5,2,2,1,2,1,3,3,3,2,2,2.6666666666666665,1.7222222222222223
+conv_0273,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,4,1,3,1,4,2,1,3,3,2,1,4,2,1,5,3,4,4,4,3,1,2,1,2.5,1.6666666666666667
+conv_0274,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,4,1,4,5,4,4,2,5,4,4,5,5,1,2,5,5,3,5,2,4,4,4,4,3.6666666666666665,1.638888888888889
+conv_0275,How should I handle conflict at work?,Try active listening and finding common ground.,3,5,4,1,4,5,4,3,2,2,5,2,2,1,5,5,2,2,2,3,4,3,5,1,3.125,1.9427083333333333
+conv_0276,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,1,5,5,1,1,1,5,2,1,4,5,3,3,4,2,1,5,1,5,3,1,4,2,2.875,2.609375
+conv_0277,How do I improve my mental health?,Practice mindfulness and seek professional support.,4,2,1,1,2,3,5,4,4,4,1,4,5,5,2,1,5,3,1,1,5,3,2,5,3.0416666666666665,2.373263888888889
+conv_0278,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,1,3,1,5,5,4,4,4,5,2,5,3,5,5,1,1,1,5,2,3,3,2,2,3.125,2.2760416666666665
+conv_0279,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,4,1,1,3,2,4,3,1,5,2,5,3,1,4,5,4,1,5,4,4,5,1,4,3.125,2.1927083333333335
+conv_0280,How should I handle conflict at work?,Try active listening and finding common ground.,3,5,2,2,1,3,4,2,1,3,3,1,1,4,1,4,4,5,3,3,3,5,4,4,2.9583333333333335,1.706597222222222
+conv_0281,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,1,5,1,5,1,2,3,3,4,2,3,4,2,3,1,5,2,4,2,4,2,4,3,1,2.7916666666666665,1.7482638888888886
+conv_0282,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,1,3,3,2,5,4,4,4,1,4,4,2,3,4,5,4,1,1,1,4,2,5,4,3.0833333333333335,1.826388888888889
+conv_0283,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,2,2,4,4,2,2,2,4,2,1,4,1,3,4,3,2,2,5,2,3,2,4,2,5,2.7916666666666665,1.331597222222222
+conv_0284,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,3,3,2,3,3,5,4,5,1,5,2,4,2,1,4,3,5,2,1,3,5,3,5,3.1666666666666665,1.8055555555555554
+conv_0285,How should I handle conflict at work?,Try active listening and finding common ground.,4,3,3,3,4,1,5,3,4,1,5,4,5,3,1,4,1,3,1,1,2,1,5,4,2.9583333333333335,2.123263888888889
+conv_0286,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,2,4,4,3,3,2,3,3,3,4,2,4,5,4,5,1,1,5,5,4,5,2,1,1,3.1666666666666665,1.8888888888888886
+conv_0287,How do I improve my mental health?,Practice mindfulness and seek professional support.,5,3,3,5,2,3,5,2,2,4,2,3,3,5,5,2,1,4,1,2,2,1,4,1,2.9166666666666665,1.9097222222222223
+conv_0288,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,5,3,5,3,2,4,1,4,1,5,5,1,4,1,2,5,2,5,5,3,2,2,3,4,3.2083333333333335,2.1649305555555554
+conv_0289,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",2,1,3,2,4,2,5,1,3,5,4,5,5,4,5,3,2,5,3,2,2,5,3,5,3.375,1.9010416666666667
+conv_0290,How should I handle conflict at work?,Try active listening and finding common ground.,4,2,5,2,3,1,5,5,2,3,4,3,5,4,3,1,2,3,3,1,5,2,3,4,3.125,1.6927083333333333
+conv_0291,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,3,2,3,1,3,3,4,1,1,3,4,3,3,2,2,4,5,2,5,1,2,2,4,5,2.8333333333333335,1.5555555555555554
+conv_0292,How do I improve my mental health?,Practice mindfulness and seek professional support.,2,2,4,4,5,1,1,3,2,5,2,5,5,5,2,4,2,5,3,1,5,3,4,5,3.3333333333333335,2.138888888888889
+conv_0293,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,3,5,2,3,2,2,3,1,3,1,5,5,3,5,4,2,2,1,5,1,2,2,5,4,2.9583333333333335,2.0399305555555554
+conv_0294,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",4,5,5,1,5,4,5,1,1,1,1,3,5,2,5,3,1,3,4,4,5,5,2,2,3.2083333333333335,2.5815972222222223
+conv_0295,How should I handle conflict at work?,Try active listening and finding common ground.,4,1,3,2,2,1,1,5,3,1,2,2,4,1,5,3,5,2,5,2,2,2,2,2,2.5833333333333335,1.8263888888888886
+conv_0296,What's a good investment strategy?,Diversify your portfolio based on risk tolerance.,4,5,4,4,1,1,1,3,1,5,4,5,1,3,3,4,5,2,5,1,2,3,4,4,3.125,2.1927083333333335
+conv_0297,How do I improve my mental health?,Practice mindfulness and seek professional support.,3,1,3,1,2,3,1,2,3,4,3,5,3,5,2,3,2,2,1,2,2,3,3,4,2.625,1.234375
+conv_0298,Can you explain quantum computing?,It uses quantum bits to process data exponentially faster.,1,2,1,5,2,1,4,4,2,5,4,4,5,1,4,3,4,1,1,2,3,1,5,3,2.8333333333333335,2.2222222222222223
+conv_0299,How to build better relationships?,"Be authentic, listen actively, and show genuine care.",3,5,4,5,5,4,4,4,4,4,5,2,2,1,2,2,5,4,4,5,2,5,1,4,3.5833333333333335,1.7430555555555556
